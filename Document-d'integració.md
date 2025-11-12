@@ -4,5 +4,5 @@ Manual per a la construcció dels nous serveis REST disponibles a la nova Plataf
 
 * Operacions addicionals AOC (a extingir): [DI PSCP - operacions addicionals.pdf](https://github.com/user-attachments/files/19646340/DI.PSCP.-.operacions.addicionals.pdf)
 
-* Operacions addicionals AOC (AWS): [DI PSCP - operacions addicionals.pdf](https://github.com/user-attachments/files/23416380/DI.PSCP.-.operacions.addicionals.pdf)
+* Operacions addicionals AOC (AWS): [DI PSCP - operacions addicionals.pdf](https://github.com/user-attachments/files/23495708/DI.PSCP.-.operacions.addicionals.pdf)
 
